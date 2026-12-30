@@ -1,10 +1,10 @@
 ## Tomi
 ==============================
-# Uthrecht house retail value prediction and deployment
+# Utrecht house retail value prediction and deployment
 
-This project is an exploratory, descriptive, and predictive analysis of houses in Utrecht, Netherlands. A Machine learning model was trained and deployed to predict house retail values, and the model was deployed as a fast API application.
+This project is an exploratory, descriptive, and predictive analysis of houses in Utrecht, the Netherlands. A Machine learning model was trained and deployed to predict house retail values, and the model was deployed as a fast API application.
 
-The whole project entailing all imports, training, testing, the deployed app and real-time inference can be seen at https://github.com/SireDestiny/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht%20house.ipynb
+The whole project, entailing all imports, training, testing, the deployed app and real-time inference can be seen at https://github.com/SireTomi/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht_house_fixed.ipynb
 
 Note: To see the full EDA, the whole Python Notebook can be explored at https://nbviewer.org/github/SireDestiny/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht%20house.ipynb
 
