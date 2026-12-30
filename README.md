@@ -6,7 +6,7 @@ This project is an exploratory, descriptive, and predictive analysis of houses i
 
 The whole project, entailing all imports, training, testing, the deployed app and real-time inference can be seen at https://github.com/SireTomi/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht_house_fixed.ipynb
 
-Note: To see the full EDA, the whole Python Notebook can be explored at https://nbviewer.org/github/SireDestiny/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht%20house.ipynb
+Note: To see the full EDA, the whole Python Notebook can be explored at https://nbviewer.org/github/SireTomi/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/Uthrecht_house_fixed.ipynb
 
 The test of the deployed model can be seen at https://github.com/SireDestiny/Utrecht-house-ml-deployment/blob/master/Structure/notebooks/utrecht%20house%20testing.ipynb
 
